@@ -530,6 +530,7 @@ This is a bug fix only release to address the following four issues.
 ## Version 8.0 (20220907-131644)
 
 ### Breaking Changes
+
 * Increases the Robocol version.
   * This means an 8.0 or later Robot Controller or Driver Station will not be able to communicate with a 7.2 or earlier Driver Station or Robot Controller.
   * If you forget to update both apps at the same time, an error message will be shown explaining which app is older and should be updated.

@@ -555,6 +555,7 @@ This is a bug fix only release to address the following four issues.
 * Removes I2C Device (Synchronous) config type (deprecated since 2018)
 
 ### Enhancements
+
 * Uncaught exceptions in OpModes no longer require a Restart Robot
   * A blue screen popping up with a stacktrace is not an SDK error; this replaces the red text in the telemetry area.
   * Since the very first SDK release, OpMode crashes have put the robot into "EMERGENCY STOP" state, only showing the first line of the exception, and requiring the user to press "Restart Robot" to continue

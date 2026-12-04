@@ -580,6 +580,7 @@ This is a bug fix only release to address the following four issues.
 ## Version 7.2 (20220723-130006)
 
 ### Breaking Changes
+
 * Updates the build tooling.  For Android Studio users, this change requires Android Studio Chipmunk 2021.2.1.
 * Removes support for devices that are not competition legal, including Modern Robotics Core Control Modules, the Matrix Controller, and HiTechnic/NXT controllers and sensors.  Support remains for Modern Robotics I2C sensors.
 
